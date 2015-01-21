@@ -20,7 +20,7 @@ This process repeats for each day in the week. The total on the Sunday of the pr
 
 For whatever reason, some agents cannot submit every day. Since the Sunday submission is incredibly important to the weekly leaderboard, Stat Tracker will attempt to guess what an agent's stats would have been on that day if they did not submit.
 
-This guessing process is incredibly straight forward. Stat Tracker already calculates a "daily rate" for each stat. This rate is the "expected increase" in a stat for each day. So, Stat Tracker will go back and find that last time that and agent submitted before Sunday, determine how many days are between that date and Sunday, and add that daily rate to the value from the last submission for each day until it gets to Sunday.
+This guessing process is incredibly straight forward. Stat Tracker already calculates a "daily rate" for each stat. This rate is the "expected increase" in a stat for each day. So, Stat Tracker will go back and find that last time that an agent submitted before Sunday, determine how many days are between that date and Sunday, and add that daily rate to the value from the last submission for each day until it gets to Sunday.
 
 Here is an example:
 * Today is Monday
