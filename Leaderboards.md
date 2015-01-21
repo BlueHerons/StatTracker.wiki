@@ -17,3 +17,7 @@ When Tuesday comes around, and the agent submits again, they now have 8,675,800 
 This process repeats for each day in the week. The total on the Sunday of the previous week is always subtracted from the agent's last submission this week.
 
 ### But, what happens if an agent does not submit on a Sunday?
+
+For whatever reason, some agents cannot submit every day. Since the Sunday submission is incredibly important to the weekly leaderboard, Stat Tracker will attempt to guess what an agent's stats would have been on that day if they did not submit.
+
+This guessing process is incredibly straight forward. Stat Tracker already calculates a "daily rate" for each stat. This rate is the "expected increase" in a stat for each day. So, Stat Tracker will go back and find that last time that and agent submitted before Sunday, determine how many days are between that date and Sunday, and add that daily rate to the value from the last submission for each day until it gets to Sunday.
