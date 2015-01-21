@@ -1,5 +1,3 @@
-# Leaderboards
-
 ## How is the weekly leaderboard calculated?
 
 The weekly leaderboards in Stat Tracker are not a rolling 7 days, like they are in the Ingress app. They use a standard calendar week, which begins on _Monday_ and ends on _Sunday_. Every Monday, the "This Week" leaderboard resets.
