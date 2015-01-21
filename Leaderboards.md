@@ -21,3 +21,11 @@ This process repeats for each day in the week. The total on the Sunday of the pr
 For whatever reason, some agents cannot submit every day. Since the Sunday submission is incredibly important to the weekly leaderboard, Stat Tracker will attempt to guess what an agent's stats would have been on that day if they did not submit.
 
 This guessing process is incredibly straight forward. Stat Tracker already calculates a "daily rate" for each stat. This rate is the "expected increase" in a stat for each day. So, Stat Tracker will go back and find that last time that and agent submitted before Sunday, determine how many days are between that date and Sunday, and add that daily rate to the value from the last submission for each day until it gets to Sunday.
+
+Here is an example:
+* Today is Monday
+* Agent X did not submit to Stat Tracker on Sunday
+* Agent X last submitted to Stat Tracker on Friday. He had 10,000 resonators deployed
+* Agent X deploys resonators at a daily rate of 100
+
+Since two days have passed between when Agent X last submitted (Friday) and Today (Monday), Stat Tracker assumes that Agent X deployed 100 resonators on Saturday, and 100 resonators on Sunday.
