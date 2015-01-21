@@ -28,4 +28,4 @@ Here is an example:
 * Agent X last submitted to Stat Tracker on Friday. He had 10,000 resonators deployed
 * Agent X deploys resonators at a daily rate of 100
 
-Since two days have passed between when Agent X last submitted (Friday) and Today (Monday), Stat Tracker assumes that Agent X deployed 100 resonators on Saturday, and 100 resonators on Sunday.
+Since two days have passed between when Agent X last submitted (Friday) and Today (Monday), Stat Tracker assumes that Agent X deployed 100 resonators on Saturday, and 100 resonators on Sunday. Stat Tracker adds those assumptions to Agent X's last submission of 10,000 for a **guesstimate of 10,200 deploys on Sunday**.
