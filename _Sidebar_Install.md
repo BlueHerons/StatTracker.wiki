@@ -1,2 +1,3 @@
-# Prerequisites
-# Google Developer Account
+## Setting Up Stat Tracker
+### Prerequisites
+### Google Developer Account
