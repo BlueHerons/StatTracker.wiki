@@ -1,12 +1,23 @@
 # Prerequisites
 
 Stat Tracker relies on 2 other pieces of software in order to run:
+* [git](//git-scm.org) for downloading the source and managing versions
 * [composer](//getcomposer.org) for dependency management and simple deployment steps
 * [ocrad](//www.gnu.org/software/ocrad/) for scanning screenshot uploads.
 
 Please refer tho the specific documentation for these projects in order to set them up in your environment.
 
-## Google Developer Account
+## Clone the Repo
+
+These directions assume that you will clone the repository on the web server into the path that you intended to run Stat Tracker on. If this is note the case (for example, you will be FTP'ing files), please pay special attention to these steps for any differences.
+
+1. Run `git clone https://github.com/BlueHerons/StatTracker.git stat-tracker`.
+2. Run `git describe-version` to generate a `VERSION` file. This file will describe the current version of the code that you have, and be used for determining when there is an update
+3. Copy `config.php.sample` to `config.php`
+4. Edit `config.php` and set the values as necessary. See the comments in the file for further instructions.
+* Settings that begin with `GOOGLE_` require you to follow the **Get a Google Developer Account** steps below.
+
+## Get a Google Developer Account
 
 By default, Stat Tracker uses Google to authenticate users: there is no self-sufficient user management built in. Google's OAuth process provides the [account email tied to a user's profile](//developers.google.com/+/api/latest/people#resource), and that email is used to determine identity. Collisions are not likely, since the "account" email is used, used is enforced as unique on Google's side.
 
