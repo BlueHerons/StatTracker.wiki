@@ -1,7 +1,7 @@
 # Prerequisites
 
 Stat Tracker relies on 2 other pieces of software in order to run:
-* [git](//git-scm.org) for downloading the source and managing versions
+* [git](http://git-scm.com) for downloading the source and managing versions
 * [composer](//getcomposer.org) for dependency management and simple deployment steps
 * [ocrad](//www.gnu.org/software/ocrad/) for scanning screenshot uploads.
 
