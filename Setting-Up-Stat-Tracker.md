@@ -15,7 +15,7 @@ These directions assume that you will clone the repository on the web server int
 2. Run `composer describe-version` to generate a `VERSION` file. This file will describe the current version of the code that you have, and be used for determining when there is an update
 3. Copy `config.php.sample` to `config.php`
 4. Edit `config.php` and set the values as necessary. See the comments in the file for further instructions.
-* Settings that begin with `GOOGLE_` require you to follow the **Get a Google Developer Account** steps below.
+ * Settings that begin with `GOOGLE_` require you to follow the **Get a Google Developer Account** steps below.
 5. Run `composer update` to download dependencies.
 
 ## Get a Google Developer Account
