@@ -1,5 +1,3 @@
-# Screens
-
 Once logged in, Stat Tracker contains three different screens: Dashboard, Submit Stats, and Leaderboards.
 
 ## Dashboard
