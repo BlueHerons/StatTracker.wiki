@@ -1,8 +1,8 @@
 # Welcome to the Stat Tracker wiki!
 
-## Getting Started
+## Deploying
 
-Learn how to set up your own instance of Stat Tracker.
+[Learn how to set up your own instance of Stat Tracker.](https://github.com/BlueHerons/StatTracker/wiki/Setting-Up-Stat-Tracker)
 
 ## Administering
 
