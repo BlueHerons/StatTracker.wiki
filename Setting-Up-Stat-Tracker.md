@@ -9,7 +9,7 @@ Please refer tho the specific documentation for these projects in order to set t
 
 ## Clone the Repo
 
-These directions assume that you will clone the repository on the web server into the path that you intended to run Stat Tracker on. If this is note the case (for example, you will be FTP'ing files), please pay special attention to these steps for any differences.
+These directions assume that you will clone the repository on the web server into the path that you intended to run Stat Tracker on. If this is not the case (for example, you will be FTP'ing files), please pay special attention to these steps for any differences.
 
 1. Run `git clone https://github.com/BlueHerons/StatTracker.git stat-tracker`.
 2. Run `composer describe-version` to generate a `VERSION` file. This file will describe the current version of the code that you have, and be used for determining when there is an update
@@ -20,7 +20,7 @@ These directions assume that you will clone the repository on the web server int
 
 ## Get a Google Developer Account
 
-By default, Stat Tracker uses Google to authenticate users: there is no self-sufficient user management built in. Google's OAuth process provides the [account email tied to a user's profile](//developers.google.com/+/api/latest/people#resource), and that email is used to determine identity. Collisions are not likely, since the "account" email is used, used is enforced as unique on Google's side.
+By default, Stat Tracker uses Google to authenticate users: there is no self-sufficient user management built in. Google's OAuth process provides the [account email tied to a user's profile](//developers.google.com/+/api/latest/people#resource), and that email is used to determine identity. Collisions are not likely, since the account email is enforced as unique on Google's side.
 
 ### Set up Google Developer Account
 
@@ -55,7 +55,7 @@ By default, Stat Tracker uses Google to authenticate users: there is no self-suf
 7) 
 * Select "Web Application"
 * In **Authorized Javascript Origins**, enter the domain[s] that your instance of Stat Tracker will be available from
-* In **Authorizsed Redirect URIs**, enter the full web address to your instance of Stat Tracker, and **append** `authenticate?action=callback`
+* In **Authorized Redirect URIs**, enter the full web address to your instance of Stat Tracker, and **append** `authenticate?action=callback`
 
 ![](https://raw.githubusercontent.com/wiki/BlueHerons/StatTracker/images/gconsole-8.png)
 
