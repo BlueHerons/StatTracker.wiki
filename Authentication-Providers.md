@@ -12,4 +12,4 @@ Since most Ingress communities are based on Google+, Stat Tracker can authentica
 
 ### Wordpress
 
-If you have a Wordpress instance set up for your local team, Stat Tracker can log users via there Wordpress credentials.
+If you have a Wordpress instance set up for your local team, Stat Tracker can log users via their Wordpress credentials.
