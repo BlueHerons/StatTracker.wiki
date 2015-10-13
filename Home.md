@@ -1,4 +1,4 @@
-# Welcome to the Stat Tracker wiki!
+# Welcome to the Stat Tracker wiki.
 
 ## Deploying
 
